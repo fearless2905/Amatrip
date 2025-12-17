@@ -15,14 +15,14 @@ class WisataController extends Controller
     {
          $this->middleware('permission:vendor-any', ['any']);
     }
-    
+
     public function create()
     {
         return view('vendor.produk.create');
     }
     public function index()
     {
-       
+
     }
 
     public function store(Request $request)
@@ -164,7 +164,7 @@ public function update(Request $request, $id)
 {
     // Validasi data input
     $request->validate([
-        
+
             'name' => 'required|string|max:255',
             'description' => 'required|string',
             'price' => 'required|numeric',
@@ -189,7 +189,7 @@ public function update(Request $request, $id)
     $wisata->name = $request->input('name');
     $wisata->description = $request->input('description');
     $wisata->price = $request->input('price');
-    
+
     // Gabungkan fasilitas yang di-input dengan fasilitas lainnya
     $facilities = $request->input('facilities', []);
     $additionalFacilities = $request->input('fasilitas_lainnya', []);
@@ -230,6 +230,6 @@ public function update(Request $request, $id)
 
     // Redirect kembali ke halaman list wisata dengan pesan sukses
     return back()->with('success', 'Wisata berhasil diubah.');
-    
+
 }
 }
