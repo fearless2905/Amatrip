@@ -25,7 +25,7 @@
                         <form id="upload-form" action="{{ route('customer.upload-image') }}" method="POST" enctype="multipart/form-data" style="display:inline;">
                             @csrf
                             <input type="file" name="image" id="image" style="display:none;" onchange="document.getElementById('upload-form').submit();">
-                            
+
                             <label for="image" class="btn btn-warning btn-sm" title="Upload new profile image"><i class="bi bi-upload"></i></label>
                         </form>
                     </div>
@@ -63,12 +63,12 @@
                     <div class="col-lg-3 col-md-4 label ">Full Name</div>
                     <div class="col-lg-9 col-md-8">{{ Auth::user()->name }}</div>
                   </div>
-                
+
                   <div class="row">
                     <div class="col-lg-3 col-md-4 label">Email</div>
                     <div class="col-lg-9 col-md-8">{{ Auth::user()->email }}</div>
                   </div>
-                  
+
                   <div class="text-center">
                       <button type="button" class="btn btn-danger" onclick="event.preventDefault(); document.getElementById('logout-form').submit();">
                           Keluar
@@ -162,7 +162,7 @@
               <h5 class="card-title">Bantuan</h5>
               <div class="d-flex justify-content-between mt-3">
                 <!-- Ikon Helpdesk dengan warna merah -->
-                <a href="mailto:  infolokatiket@gmail.com" class="text-decoration-none">
+                <a href="mailto:  infoAmatrip@gmail.com" class="text-decoration-none">
                   <i class="fas fa-headset fa-2x text-danger"></i>
                   <span class="ms-2">Helpdesk</span>
                 </a>
@@ -174,7 +174,7 @@
                   <a href="https://twitter.com" class="text-decoration-none me-2" target="_blank">
                     <i class="fab fa-twitter fa-2x"></i>
                   </a>
-                  <a href="https://www.instagram.com/lokatiket.id?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="text-decoration-none" target="_blank">
+                  <a href="https://www.instagram.com/Amatrip.id?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="text-decoration-none" target="_blank">
                     <i class="fab fa-instagram fa-2x"></i>
                   </a>
                 </div>

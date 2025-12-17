@@ -40,9 +40,7 @@
                 </div>
               </form>
             </div>
-            <div id="search-results">
-              <!-- Hasil pencarian akan ditampilkan di sini -->
-            </div>
+
             <div class=" my-4">
             <p>Or browse the highlights</p>
             <p class="browse d-md-flex">
@@ -66,18 +64,18 @@
             </div>
             <div class="tag-widget post-tag-container mb-5 mt-5">
                         <div class="tagcloud">
-                        <p>Most frequently appearing tags in articles</p>
+                        <p</p>
                         @foreach($topTags as $tag => $count)
                             <a href="{{route('tags',$tag)}}" class="tag-cloud-link" style="color: white;">{{ $tag }}</a>
                             @endforeach
                         </div>
                     </div>
-            
+
           </div>
         </div>
       </div>
     </div>
-    
+
     <section class="ftco-section services-section bg-light">
       <div class="container">
         <div class="row d-flex">
@@ -399,7 +397,7 @@
         </div>
       </div>
     </section>
-   
+
     <section class="ftco-section" id="top-tour-packages">
       <div class="container">
         <div class="row justify-content-start mb-5 pb-3">
@@ -411,14 +409,14 @@
       </div>
       <div class="container-fluid">
         <div class="row">
-        @foreach($wisatas as $wisata) 
+        @foreach($wisatas as $wisata)
           <div class="col-sm col-md-6 col-lg ftco-animate">
             <div class="destination">
             @php
                 $images = json_decode($wisata->images, true);
               @endphp
 
-              <a href="{{ route('customer.show', $wisata) }}" class="img img-2 d-flex justify-content-center align-items-center" 
+              <a href="{{ route('customer.show', $wisata) }}" class="img img-2 d-flex justify-content-center align-items-center"
                 style="background-image: url({{ isset($images[0]) ? asset('storage/images/' . $images[0]) : '' }})">
                 <div class="icon d-flex justify-content-center align-items-center">
                     <span class="icon-search2"></span>
@@ -429,7 +427,7 @@
                   <div class="one">
                     <h3><a href="#">{{$wisata->name}}</a></h3>
                     <p class="rate">
-                      
+
                       <span>⭐ {{$wisata->rating_text}}</span>
                     </p>
                   </div>
@@ -442,7 +440,7 @@
                 </p>
                 <hr />
                 <p class="bottom-area d-flex">
-                  <span><i class="icon-map-o"></i> Nusa Tenggara Timur</span>
+                  <span><i class="icon-map-o"></i> Indonesia</span>
                   <span class="ml-auto"><a href="#">Discover</a></span>
                 </p>
               </div>
@@ -453,7 +451,7 @@
       </div>
     </section>
 
-  
+
 
     <section class="ftco-section testimony-section bg-light">
       <div class="container">
@@ -493,7 +491,7 @@ let doneTypingInterval = 500; // waktu tunggu setelah berhenti mengetik (dalam m
 $('#search-input').on('input', function() {
   clearTimeout(typingTimer);
   let query = $(this).val();
-  
+
   if (query.length > 2) {
     typingTimer = setTimeout(function() {
       $.ajax({

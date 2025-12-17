@@ -63,10 +63,10 @@
 
 @section('content')
 <div class="container">
-    @if($order->isEmpty())
+    @if($orders->isEmpty())
         <p class="text-center">Tidak ada riwayat pesanan yang ditemukan.</p>
     @else
-        @foreach($order as $item)
+        @foreach($orders as $item)
             <div class="booking-card">
                 <div class="row">
                     <div class="col-md-4">

@@ -3,7 +3,7 @@
 
     <div
       class="hero-wrap js-fullheight"
-      style="background-image: url('{{ asset('images/abc.webp') }}');"
+      style="background-image: url('{{ asset('images/penglipuran1.jpg') }}');"
     >
       <div class="overlay"></div>
       <div class="container">
@@ -23,7 +23,7 @@
                         <span>Blog</span>
                         </p>
                         <h1 class="mb-3 bread" data-scrollax="properties: { translateY: '30%', opacity: 1.6 }">
-                            Biotic &amp; Articles
+                             Articles
                         </h1>
             </div>
         </div>
@@ -80,5 +80,5 @@
                                               </div>
                                           </div>
         </section>
-        
+
         @endsection

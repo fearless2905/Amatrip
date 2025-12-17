@@ -18,7 +18,7 @@
             <div class="col-12 grid-margin">
                 <div class="card">
                     <div class="card-body">
-                        <h4 class="card-title">Laporan Penjualan Tiket</h4>
+                        <h4 class="card-title">Daftar Artikel</h4>
                         <!-- Data Table -->
                         <div class="table-responsive mt-4">
                         <table class="table table-striped datatable">

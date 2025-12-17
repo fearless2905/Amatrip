@@ -1,6 +1,6 @@
 @extends('Landing_page.layout.app')
 @section('content')
-    
+
     <div class="hero-wrap js-fullheight" style="background-image: url('images/Borobudur.jpg');">
       <div class="overlay"></div>
       <div class="container">
@@ -67,14 +67,14 @@
           </div> -->
           <div class="col-lg-12">
           	<div class="row">
-          		@foreach($wisatas as $wisata) 
+          		@foreach($wisatas as $wisata)
 				<div class="col-md-4 ftco-animate">
 					<div class="destination">
 					@php
 						$images = json_decode($wisata->images, true);
 					@endphp
 
-					<a href="{{ route('customer.show', $wisata) }}" class="img img-2 d-flex justify-content-center align-items-center" 
+					<a href="{{ route('customer.show', $wisata) }}" class="img img-2 d-flex justify-content-center align-items-center"
 						style="background-image: url({{ isset($images[0]) ? asset('storage/images/' . $images[0]) : '' }})">
 						<div class="icon d-flex justify-content-center align-items-center">
 							<span class="icon-search2"></span>
@@ -85,7 +85,7 @@
 						<div class="one">
 							<h3><a href="#">{{$wisata->name}}</a></h3>
 							<p class="rate">
-							
+
 							<span>⭐ {{$wisata->rating_text}}</span>
 							</p>
 						</div>
@@ -98,7 +98,7 @@
 						</p>
 						<hr />
 						<p class="bottom-area d-flex">
-						<span><i class="icon-map-o"></i> Nusa Tenggara Timur</span>
+						<span><i class="icon-map-o"></i> Indonesia</span>
 						<span class="ml-auto"><a href="#">Discover</a></span>
 						</p>
 					</div>

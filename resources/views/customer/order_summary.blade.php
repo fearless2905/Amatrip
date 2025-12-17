@@ -12,7 +12,7 @@
         data-client-key="{{config('midtrans.client_key')}}">
     </script>
     <!-- Note: replace with src="https://app.midtrans.com/snap/snap.js" for Production environment -->
-    <title>Lokatiket</title>
+    <title>Amatrip</title>
     <link rel="stylesheet" href="../../../assets/css/summary.css">
 </head>
 <div class="container cart" style="padding-top: 5rem;">
@@ -22,9 +22,9 @@
                     <div class="d-flex justify-content-between align-items-center mt-3 p-2 items">
                     <div class="d-flex flex-row">
                         <div class="ml-2">
-                            
+
                             <img src="{{ asset('storage/images/' . json_decode($order->wisata->images)[0]) }}" alt="Product Image" class="img-fluid" style="max-height: 100px; object-fit: cover;">
-                            
+
                         </div>
                     </div>
                     <div class="d-flex flex-row align-items-center">
@@ -91,10 +91,10 @@
       // Trigger snap popup. @TODO: Replace TRANSACTION_TOKEN_HERE with your transaction token.
       // Also, use the embedId that you defined in the div above, here.
       window.snap.pay('{{$snapToken}}', {
-       
+
         onSuccess: function (result) {
           /* You may add your own implementation here */
-          // alert("payment success!"); 
+          // alert("payment success!");
           window.location.href = '/customer/invoice/{{$order->id}}'
           console.log(result);
         },

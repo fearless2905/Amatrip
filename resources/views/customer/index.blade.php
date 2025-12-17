@@ -115,7 +115,7 @@
           </a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="{{route('customer.riwayat')}}">
+          <a class="nav-link" href="{{route('customer.history')}}">
           <i class="fa-solid fa-bell" style="font-size: 26px;"></i>
           <span>Pesanan</span>
           </a>
@@ -283,7 +283,7 @@
         </div>
       </div>
     </div>
-    
+
     <div class="row">
       <div class="col-md-12">
         <div class="product-grid row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 row-cols-xl-5">

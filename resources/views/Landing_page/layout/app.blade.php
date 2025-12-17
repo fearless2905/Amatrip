@@ -108,11 +108,7 @@
                 ><span>Login</span></a
               >
             </li>
-            <li class="nav-item cta" style="margin-left: 5px;">
-              <a href="#" class="nav-link"
-                ><span>Join as a partner</span></a
-              >
-            </li>
+            
           </ul>
         </div>
       </div>
@@ -168,7 +164,7 @@
                   <li>
                     <a href="#"
                       ><span class="icon icon-envelope"></span
-                      ><span class="text">info@yourdomain.com</span></a
+                      ><span class="text">amatrip@gmail.com</span></a
                     >
                   </li>
                 </ul>
@@ -184,8 +180,8 @@
               <script>
                 document.write(new Date().getFullYear());
               </script>
-              All rights reserved | This template is made by
-              <a href="https://colorlib.com" target="_blank">Colorlib</a>
+              All rights reserved | This website is made by
+              <a href="https://colorlib.com" target="_blank">Cihuyy</a>
               <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
             </p>
           </div>

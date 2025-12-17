@@ -6,13 +6,13 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>Lokatiket</title>
+  <title>Amatrip</title>
   <meta content="" name="description">
   <meta content="" name="keywords">
 
   <!-- Favicons -->
-  <link href="../../../assets/images/logo.png" rel="icon">
-  <link href="../../../assets/images/logo.png" rel="apple-touch-icon">
+  <link href="../../../assets/images/amatrip.png" rel="icon">
+  <link href="../../../assets/images/amatrip.png" rel="apple-touch-icon">
   <script src="{{ asset('js/app.js') }}" defer></script>
   <!-- Google Fonts -->
   <link href="https://fonts.gstatic.com" rel="preconnect">
@@ -40,12 +40,12 @@
 
     <div class="d-flex align-items-center justify-content-between">
       <a href="index.html" class="logo d-flex align-items-center">
-        <img src="../../../assets/images/logolk.png" alt="lokatiket">
+        <img src="../../../assets/images/amatrip.png" alt="lokatiket">
       </a>
       <i class="bi bi-list toggle-sidebar-btn"></i>
     </div><!-- End Logo -->
 
-   
+
 
     <nav class="header-nav ms-auto">
       <ul class="d-flex align-items-center">
@@ -53,10 +53,10 @@
         <li class="nav-item d-block d-lg-none">
         </li><!-- End Search Icon-->
 
-        
-        
 
-        
+
+
+
         <li class="nav-item dropdown pe-3">
 
           <a class="nav-link nav-profile d-flex align-items-center pe-0" href="#" data-bs-toggle="dropdown">
@@ -65,7 +65,7 @@
           </a><!-- End Profile Iamge Icon -->
 
           <ul class="dropdown-menu dropdown-menu-end dropdown-menu-arrow profile">
-           
+
             <li>
             <a class="dropdown-item d-flex align-items-center" href="{{ route('logout') }}"
                                        onclick="event.preventDefault();
@@ -156,14 +156,14 @@
   <!-- ======= Footer ======= -->
   <footer id="footer" class="footer">
     <div class="copyright">
-      &copy; Copyright <strong><span>Lokatiket</span></strong>. All Rights Reserved
+      &copy; Copyright <strong><span>Amatrip</span></strong>. All Rights Reserved
     </div>
     <div class="credits">
       <!-- All the links in the footer should remain intact. -->
       <!-- You can delete the links only if you purchased the pro version. -->
       <!-- Licensing information: https://bootstrapmade.com/license/ -->
       <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/nice-admin-bootstrap-admin-html-template/ -->
-      Designed by <a href="https://bootstrapmade.com/">FerianArdiansa</a>
+      Designed by <a href="https://bootstrapmade.com/">Alif Bayu</a>
     </div>
   </footer><!-- End Footer -->
 
